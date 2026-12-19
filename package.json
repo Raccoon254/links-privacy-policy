@@ -1,4 +1,5 @@
 {
+	"packageManager": "pnpm@12.30.1",
 	"name": "links-policy",
 	"private": true,
 	"version": "0.0.1",
